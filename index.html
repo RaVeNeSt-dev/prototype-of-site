@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="IT-компас — понятный справочник по основам информатики и миру IT-профессий для школьников.">
+  <meta name="theme-color" content="#0b1020">
+  <title>IT-компас — информатика и профессии будущего</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+
+  <main id="main-content">
+    <!-- Главный экран -->
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="container home-hero__inner">
+        <div class="home-hero__content">
+          <p class="home-hero__eyebrow"><span class="home-hero__eyebrow-dot" aria-hidden="true"></span> Твой первый шаг в мир технологий</p>
+          <h1 class="home-hero__title" id="hero-title">Разберись в <span>IT</span>. Найди своё направление.</h1>
+          <p class="home-hero__description">Информатика без сложных слов, знакомство с востребованными профессиями и небольшой тест, который поможет понять, что тебе интересно.</p>
+          <div class="home-hero__actions">
+            <a class="button" href="quiz.html">Пройти профориентационный тест <span aria-hidden="true">→</span></a>
+            <a class="button button--secondary" href="handbook.html">Изучить справочник</a>
+          </div>
+          <ul class="home-hero__notes" aria-label="Преимущества портала">
+            <li><span aria-hidden="true">✓</span> Простые объяснения</li>
+            <li><span aria-hidden="true">✓</span> Бесплатный доступ</li>
+            <li><span aria-hidden="true">✓</span> Для начинающих</li>
+          </ul>
+        </div>
+
+        <div class="home-hero__visual" aria-label="Иллюстрация программного кода">
+          <div class="home-code-card">
+            <div class="home-code-card__top">
+              <span class="home-code-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>first_steps.js</span>
+              <span class="home-code-card__status">● online</span>
+            </div>
+            <pre class="home-code-card__code"><code><span class="code-muted">// Твоё знакомство с IT</span>
+<span class="code-purple">const</span> <span class="code-blue">future</span> = {
+  curiosity: <span class="code-green">true</span>,
+  skills: <span class="code-yellow">"in progress"</span>,
+  possibilities: <span class="code-green">Infinity</span>
+};
+
+<span class="code-purple">function</span> <span class="code-blue">startJourney</span>() {
+  <span class="code-purple">return</span> <span class="code-yellow">"Поехали!"</span>;
+}</code></pre>
+            <div class="home-code-card__bottom"><span class="home-code-card__pulse"></span> Начни с одного шага</div>
+          </div>
+          <div class="home-hero__floating home-hero__floating--top" aria-hidden="true">&lt;/&gt;</div>
+          <div class="home-hero__floating home-hero__floating--bottom" aria-hidden="true">{ }</div>
+        </div>
+      </div>
+      <div class="home-hero__glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- Основные разделы -->
+    <section class="section" aria-labelledby="directions-title">
+      <div class="container">
+        <p class="section__eyebrow">Исследуй IT-компас</p>
+        <h2 class="section__title" id="directions-title">С чего начнём?</h2>
+        <p class="section__description">Выбери интересующий раздел — каждый поможет открыть для себя новую сторону информационных технологий.</p>
+
+        <div class="card-grid home-directions__grid">
+          <article class="card home-direction-card">
+            <div class="card__icon" aria-hidden="true">⌘</div>
+            <span class="tag">Выбор профессии</span>
+            <h3 class="card__title">IT-профессии</h3>
+            <p class="card__text">Узнай, чем занимаются программисты, дизайнеры, тестировщики, аналитики и другие специалисты.</p>
+            <a class="card__link" href="professions.html">Посмотреть профессии <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card home-direction-card">
+            <div class="card__icon" aria-hidden="true">&lt;/&gt;</div>
+            <span class="tag">Учись в своём темпе</span>
+            <h3 class="card__title">Справочник</h3>
+            <p class="card__text">Разберись с алгоритмами, переменными, условиями, циклами и блок-схемами на понятных примерах.</p>
+            <a class="card__link" href="handbook.html">Открыть справочник <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card home-direction-card">
+            <div class="card__icon" aria-hidden="true">✳</div>
+            <span class="tag">Проверь интересы</span>
+            <h3 class="card__title">Профориентационный тест</h3>
+            <p class="card__text">Ответь на несколько вопросов о своих интересах и получи подсказку о подходящих IT-направлениях.</p>
+            <a class="card__link" href="quiz.html">Пройти тест <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Зачем изучать IT -->
+    <section class="section section--compact home-benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="home-benefits__heading">
+          <div>
+            <p class="section__eyebrow">Технологии вокруг нас</p>
+            <h2 class="section__title" id="benefits-title">Зачем изучать IT сегодня?</h2>
+            <p class="section__description">Информационные технологии — это не только написание кода. Они помогают решать задачи в самых разных сферах жизни.</p>
+          </div>
+          <span class="home-benefits__decoration" aria-hidden="true">01—04</span>
+        </div>
+
+        <div class="card-grid home-benefits__grid">
+          <article class="card home-benefit-card">
+            <div class="card__icon" aria-hidden="true">◈</div>
+            <h3 class="card__title">Навык на каждый день</h3>
+            <p class="card__text">Понимание технологий помогает увереннее пользоваться цифровыми сервисами и оценивать информацию в интернете.</p>
+          </article>
+
+          <article class="card home-benefit-card">
+            <div class="card__icon" aria-hidden="true">↗</div>
+            <h3 class="card__title">Много направлений</h3>
+            <p class="card__text">В IT есть задачи для тех, кто любит математику, творчество, общение, исследования или решение логических задач.</p>
+          </article>
+
+          <article class="card home-benefit-card">
+            <div class="card__icon" aria-hidden="true">⌘</div>
+            <h3 class="card__title">Возможность создавать</h3>
+            <p class="card__text">С помощью технологий можно создавать сайты, приложения, игры, полезные сервисы и собственные проекты.</p>
+          </article>
+
+          <article class="card home-benefit-card">
+            <div class="card__icon" aria-hidden="true">◎</div>
+            <h3 class="card__title">Развитие мышления</h3>
+            <p class="card__text">Изучение информатики тренирует логику, умение разбивать сложную задачу на шаги и искать решения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="home-cta">
+          <div>
+            <p class="section__eyebrow">Не обязательно знать всё заранее</p>
+            <h2 class="home-cta__title">Твоё направление начинается с интереса.</h2>
+            <p class="home-cta__text">Попробуй тест и узнай, какие области IT могут тебе подойти.</p>
+          </div>
+          <a class="button" href="quiz.html">Найти своё направление <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

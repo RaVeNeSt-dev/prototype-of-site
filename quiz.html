@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Профориентационный тест IT-компас: узнай, какие IT-направления могут подойти тебе по интересам.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Профориентационный тест — IT-компас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+
+  <main id="main-content">
+    <section class="section quiz-section" aria-labelledby="quiz-title">
+      <div class="container quiz-container">
+        <div class="quiz-intro">
+          <p class="section__eyebrow">Найди своё направление</p>
+          <h1 class="section__title" id="quiz-title">Какое IT-направление тебе подходит?</h1>
+          <p class="section__description">Ответь на 10 вопросов о том, что тебе интересно и как тебе нравится решать задачи. Здесь нет правильных или неправильных ответов.</p>
+        </div>
+
+        <section class="quiz-panel" aria-label="Профориентационный тест">
+          <div class="quiz-progress" data-quiz-progress-wrap>
+            <div class="quiz-progress__meta">
+              <span class="quiz-progress__label">Твой прогресс</span>
+              <span class="quiz-progress__count" data-quiz-count>Вопрос 1 из 10</span>
+            </div>
+            <div class="quiz-progress__track" role="progressbar" aria-label="Прогресс теста" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-quiz-progress>
+              <span class="quiz-progress__bar" data-quiz-progress-bar></span>
+            </div>
+          </div>
+
+          <div class="quiz-question" data-quiz-question aria-live="polite">
+            <p class="quiz-question__number" data-question-number>ВОПРОС 01</p>
+            <h2 class="quiz-question__title" id="question-title" data-question-title>Загружаем вопрос…</h2>
+            <p class="quiz-question__hint">Выбери вариант, который ближе всего тебе.</p>
+            <div class="quiz-answers" data-quiz-answers role="group" aria-labelledby="question-title"></div>
+            <div class="quiz-controls">
+              <button class="button button--secondary quiz-controls__back" type="button" data-quiz-back disabled>← Назад</button>
+              <span class="quiz-controls__note">Можно изменить ответ до завершения теста</span>
+            </div>
+          </div>
+
+          <section class="quiz-result" data-quiz-result aria-labelledby="result-title" hidden>
+            <div class="quiz-result__icon" aria-hidden="true">✦</div>
+            <p class="section__eyebrow">Твой результат</p>
+            <h2 class="quiz-result__title" id="result-title" data-result-title></h2>
+            <div class="quiz-result__match">
+              <strong data-result-percent>0%</strong>
+              <span>совпадение по твоим ответам</span>
+            </div>
+            <p class="quiz-result__description" data-result-description></p>
+            <div class="quiz-result__reason">
+              <h3>Почему это может тебе подойти</h3>
+              <p data-result-reason></p>
+            </div>
+            <p class="quiz-result__note">Результат — ориентир для знакомства с профессиями, а не окончательный выбор. Исследуй разные роли и пробуй небольшие проекты.</p>
+            <div class="quiz-result__actions">
+              <button class="button" type="button" data-quiz-restart>Пройти заново <span aria-hidden="true">↻</span></button>
+              <a class="button button--secondary" href="professions.html">Посмотреть все профессии <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

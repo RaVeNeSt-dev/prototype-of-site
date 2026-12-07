@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Познакомься с IT-профессиями: разработка, дизайн, аналитика, тестирование и DevOps. Простые описания, технологии и советы для старта.">
+  <meta name="theme-color" content="#0b1020">
+  <title>IT-профессии — IT-компас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js" defer></script>
+  <script src="js/professions.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main id="main-content">
+    <section class="section professions-page" aria-labelledby="professions-title">
+      <div class="container">
+        <p class="section__eyebrow">Исследуй возможности</p>
+        <h1 class="section__title professions-page__title" id="professions-title">Кем можно стать в IT?</h1>
+        <p class="section__description professions-page__intro">В IT работают не только программисты. Здесь нужны люди, которые придумывают интерфейсы, анализируют данные, проверяют приложения и помогают большим системам работать без перебоев. Выбери направление и познакомься с профессиями.</p>
+
+        <div class="profession-filters" role="group" aria-label="Фильтр профессий по направлениям">
+          <button class="profession-filters__button is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="profession-filters__button" type="button" data-filter="development" aria-pressed="false">Разработка</button>
+          <button class="profession-filters__button" type="button" data-filter="design" aria-pressed="false">Дизайн и UX</button>
+          <button class="profession-filters__button" type="button" data-filter="data" aria-pressed="false">Аналитика и Data Science</button>
+          <button class="profession-filters__button" type="button" data-filter="qa-devops" aria-pressed="false">Тестирование и DevOps</button>
+        </div>
+        <p class="profession-results" aria-live="polite"><span data-results-count>10</span> профессий</p>
+
+        <div class="card-grid profession-grid" data-profession-grid>
+          <article class="card profession-card" data-category="development">
+            <div class="profession-card__top"><span class="card__icon">&lt;/&gt;</span><span class="tag">Разработка</span></div>
+            <h2 class="card__title">Frontend-разработчик</h2>
+            <p class="card__text">Создаёт видимую часть сайтов и веб-приложений: страницы, меню, кнопки, формы и анимации, с которыми взаимодействует пользователь.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Технологии</span><div class="profession-tags"><span class="profession-tags__item">HTML</span><span class="profession-tags__item">CSS</span><span class="profession-tags__item">JavaScript</span><span class="profession-tags__item">React</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="frontend">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="development">
+            <div class="profession-card__top"><span class="card__icon">{ }</span><span class="tag">Разработка</span></div>
+            <h2 class="card__title">Backend-разработчик</h2>
+            <p class="card__text">Разрабатывает внутреннюю часть сервиса: обработку запросов, правила работы приложения, авторизацию и связь с базой данных.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Технологии</span><div class="profession-tags"><span class="profession-tags__item">Python</span><span class="profession-tags__item">Java</span><span class="profession-tags__item">SQL</span><span class="profession-tags__item">API</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="backend">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="development">
+            <div class="profession-card__top"><span class="card__icon">⌘</span><span class="tag">Разработка</span></div>
+            <h2 class="card__title">Fullstack-разработчик</h2>
+            <p class="card__text">Работает и с интерфейсом, и с серверной частью. Может собрать веб-приложение целиком, соединяя разные части в одну систему.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Технологии</span><div class="profession-tags"><span class="profession-tags__item">HTML/CSS</span><span class="profession-tags__item">JavaScript</span><span class="profession-tags__item">Node.js</span><span class="profession-tags__item">SQL</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="fullstack">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="design">
+            <div class="profession-card__top"><span class="card__icon">✳</span><span class="tag">Дизайн и UX</span></div>
+            <h2 class="card__title">UI/UX-дизайнер</h2>
+            <p class="card__text">Продумывает внешний вид и удобство цифровых продуктов: как расположены элементы и насколько легко человеку выполнить задачу.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Инструменты</span><div class="profession-tags"><span class="profession-tags__item">Figma</span><span class="profession-tags__item">Прототипы</span><span class="profession-tags__item">Wireframes</span><span class="profession-tags__item">UX-исследования</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="designer">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="data">
+            <div class="profession-card__top"><span class="card__icon">⌁</span><span class="tag">Аналитика и Data Science</span></div>
+            <h2 class="card__title">Data Scientist</h2>
+            <p class="card__text">Ищет закономерности в больших наборах данных и создаёт модели, которые помогают делать прогнозы или находить полезные решения.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Технологии</span><div class="profession-tags"><span class="profession-tags__item">Python</span><span class="profession-tags__item">Pandas</span><span class="profession-tags__item">Статистика</span><span class="profession-tags__item">ML</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="data-scientist">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="data">
+            <div class="profession-card__top"><span class="card__icon">▥</span><span class="tag">Аналитика и Data Science</span></div>
+            <h2 class="card__title">Аналитик данных</h2>
+            <p class="card__text">Собирает и изучает данные, превращает цифры в понятные выводы, графики и отчёты, чтобы помочь команде принимать решения.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Инструменты</span><div class="profession-tags"><span class="profession-tags__item">SQL</span><span class="profession-tags__item">Excel</span><span class="profession-tags__item">Python</span><span class="profession-tags__item">Power BI</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="analyst">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="qa-devops">
+            <div class="profession-card__top"><span class="card__icon">✓</span><span class="tag">Тестирование и DevOps</span></div>
+            <h2 class="card__title">QA-инженер</h2>
+            <p class="card__text">Проверяет программы и сайты, ищет ошибки и выясняет, соответствует ли продукт требованиям и удобно ли им пользоваться.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Инструменты</span><div class="profession-tags"><span class="profession-tags__item">Тест-кейсы</span><span class="profession-tags__item">Postman</span><span class="profession-tags__item">SQL</span><span class="profession-tags__item">Selenium</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="qa">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="qa-devops">
+            <div class="profession-card__top"><span class="card__icon">∞</span><span class="tag">Тестирование и DevOps</span></div>
+            <h2 class="card__title">DevOps-инженер</h2>
+            <p class="card__text">Помогает разработчикам быстро и надёжно выпускать обновления, автоматизирует сборку и развёртывание приложений, следит за инфраструктурой.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Технологии</span><div class="profession-tags"><span class="profession-tags__item">Linux</span><span class="profession-tags__item">Docker</span><span class="profession-tags__item">Git</span><span class="profession-tags__item">CI/CD</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="devops">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="development">
+            <div class="profession-card__top"><span class="card__icon">▣</span><span class="tag">Разработка</span></div>
+            <h2 class="card__title">Мобильный разработчик</h2>
+            <p class="card__text">Создаёт приложения для смартфонов и планшетов: от простых заметок до сервисов, которыми пользуются миллионы людей.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Технологии</span><div class="profession-tags"><span class="profession-tags__item">Kotlin</span><span class="profession-tags__item">Swift</span><span class="profession-tags__item">Dart</span><span class="profession-tags__item">Flutter</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="mobile">Подробнее</button>
+          </article>
+
+          <article class="card profession-card" data-category="data">
+            <div class="profession-card__top"><span class="card__icon">⌕</span><span class="tag">Аналитика и Data Science</span></div>
+            <h2 class="card__title">Системный аналитик</h2>
+            <p class="card__text">Выясняет, что нужно пользователям и бизнесу, описывает требования и помогает команде понять, как должна работать будущая система.</p>
+            <div class="profession-card__stack"><span class="profession-card__stack-label">Инструменты</span><div class="profession-tags"><span class="profession-tags__item">BPMN</span><span class="profession-tags__item">UML</span><span class="profession-tags__item">SQL</span><span class="profession-tags__item">API</span></div></div>
+            <button class="button button--secondary button--small profession-card__more" type="button" data-profession="system-analyst">Подробнее</button>
+          </article>
+        </div>
+
+        <p class="profession-empty" data-empty-state hidden>В этом направлении пока нет карточек. Выбери другую категорию.</p>
+      </div>
+    </section>
+
+    <section class="section section--compact profession-hint">
+      <div class="container"><div class="profession-hint__inner">
+        <div><p class="section__eyebrow">Не знаешь, с чего начать?</p><h2 class="profession-hint__title">Попробуй определить, что тебе ближе</h2><p class="profession-hint__text">Ответь на несколько вопросов о своих интересах — квиз подскажет IT-направления, которые стоит изучить подробнее.</p></div>
+        <a class="button" href="quiz.html">Пройти тест →</a>
+      </div></div>
+    </section>
+  </main>
+
+  <div class="profession-modal" data-profession-modal hidden>
+    <div class="profession-modal__backdrop" data-modal-close></div>
+    <section class="profession-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description" tabindex="-1">
+      <button class="profession-modal__close" type="button" aria-label="Закрыть окно" data-modal-close>×</button>
+      <p class="section__eyebrow" data-modal-category></p>
+      <h2 class="profession-modal__title" id="modal-title" data-modal-title></h2>
+      <p class="profession-modal__description" id="modal-description" data-modal-description></p>
+      <div class="profession-modal__columns">
+        <div class="profession-modal__column"><h3>Что может понравиться</h3><ul data-modal-pros></ul></div>
+        <div class="profession-modal__column"><h3>С какими трудностями можно столкнуться</h3><ul data-modal-cons></ul></div>
+      </div>
+      <div class="profession-modal__entry"><h3>Порог входа: с чего начать</h3><p data-modal-entry></p></div>
+      <div class="profession-modal__stack"><h3>Что изучать</h3><div class="profession-tags" data-modal-stack></div></div>
+    </section>
+  </div>
+
+  <div data-site-footer></div>
+</body>
+</html>

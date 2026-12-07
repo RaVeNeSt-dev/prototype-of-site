@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Справочник IT-компаса: понятные объяснения информатики, примеры и основы программирования для школьников.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Справочник — IT-компас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js" defer></script>
+  <script src="js/handbook.js" defer></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main id="main-content">
+    <section class="section handbook-hero">
+      <div class="container">
+        <p class="section__eyebrow">Учись и пробуй</p>
+        <h1 class="section__title handbook-hero__title">Справочник по информатике</h1>
+        <p class="section__description handbook-hero__intro">Разбирайся в цифровом мире шаг за шагом: от устройства компьютера и представления информации до алгоритмов, программирования и веб-разработки. Объяснения написаны простым языком, а примеры помогут связать теорию с практикой.</p>
+        <div class="handbook-level-note"><span class="handbook-level-note__icon" aria-hidden="true">⌁</span><p><strong>Выбирай удобный уровень:</strong> базовый — знакомство с основами (5–7 классы), средний — школьная информатика (8–9 классы), продвинутый — первые IT-понятия и инструменты.</p></div>
+      </div>
+    </section>
+
+    <section class="section section--compact handbook-content" aria-labelledby="handbook-list-title">
+      <div class="container">
+        <div class="handbook-toolbar">
+          <div class="handbook-search">
+            <label class="visually-hidden" for="handbook-search">Поиск по справочнику</label>
+            <span class="handbook-search__icon" aria-hidden="true">⌕</span>
+            <input id="handbook-search" class="handbook-search__input" type="search" placeholder="Найти термин или тему, например «цикл»..." autocomplete="off">
+            <button class="handbook-search__clear" type="button" id="clear-search" aria-label="Очистить поиск" hidden>×</button>
+          </div>
+          <p class="handbook-count" id="handbook-count" aria-live="polite">Загружаем материалы…</p>
+        </div>
+
+        <div class="handbook-filter-group">
+          <h2 class="handbook-filter-group__title">Тематический раздел</h2>
+          <div class="handbook-filters" id="category-filters" aria-label="Фильтр по темам">
+            <button class="handbook-filter is-active" type="button" data-category="all" aria-pressed="true">Все темы</button>
+            <button class="handbook-filter" type="button" data-category="information" aria-pressed="false">Информация и кодирование</button>
+            <button class="handbook-filter" type="button" data-category="number-systems" aria-pressed="false">Системы счисления и логика</button>
+            <button class="handbook-filter" type="button" data-category="computer" aria-pressed="false">Устройство компьютера</button>
+            <button class="handbook-filter" type="button" data-category="algorithms" aria-pressed="false">Алгоритмы и структуры данных</button>
+            <button class="handbook-filter" type="button" data-category="networks" aria-pressed="false">Сети и интернет</button>
+            <button class="handbook-filter" type="button" data-category="programming" aria-pressed="false">Программирование и веб</button>
+          </div>
+        </div>
+
+        <div class="handbook-filter-group handbook-filter-group--levels">
+          <h2 class="handbook-filter-group__title">Уровень сложности</h2>
+          <div class="handbook-filters" id="level-filters" aria-label="Фильтр по уровню">
+            <button class="handbook-filter is-active" type="button" data-level="all" aria-pressed="true">Все уровни</button>
+            <button class="handbook-filter" type="button" data-level="basic" aria-pressed="false">Базовый · 5–7 классы</button>
+            <button class="handbook-filter" type="button" data-level="middle" aria-pressed="false">Средний · 8–9 классы</button>
+            <button class="handbook-filter" type="button" data-level="advanced" aria-pressed="false">Продвинутый · IT</button>
+          </div>
+        </div>
+
+        <div class="handbook-results-heading">
+          <div><p class="section__eyebrow">Материалы для изучения</p><h2 class="section__title" id="handbook-list-title">Выбери тему и начни разбираться</h2></div>
+          <button class="button button--secondary button--small" id="reset-filters" type="button">Сбросить фильтры</button>
+        </div>
+
+        <div class="handbook-grid card-grid" id="handbook-grid" aria-live="polite"></div>
+        <div class="handbook-empty" id="handbook-empty" hidden><span aria-hidden="true">⌕</span><h3>Ничего не найдено</h3><p>Попробуй изменить запрос или выбрать другие фильтры.</p><button class="button button--secondary button--small" id="empty-reset" type="button">Показать все темы</button></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="handbook-modal" id="handbook-modal" hidden>
+    <div class="handbook-modal__backdrop" data-handbook-close></div>
+    <section class="handbook-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="handbook-modal-title" aria-describedby="handbook-modal-description" tabindex="-1">
+      <button class="handbook-modal__close" type="button" aria-label="Закрыть окно" data-handbook-close>×</button>
+      <p class="section__eyebrow" id="handbook-modal-meta"></p>
+      <h2 class="handbook-modal__title" id="handbook-modal-title"></h2>
+      <div class="handbook-modal__body" id="handbook-modal-description"></div>
+      <div class="handbook-modal__example" id="handbook-modal-example" hidden><h3>Пример</h3><pre><code id="handbook-modal-code"></code></pre><p id="handbook-modal-explanation"></p></div>
+      <div class="handbook-modal__takeaway" id="handbook-modal-takeaway"></div>
+    </section>
+  </div>
+  <div data-site-footer></div>
+</body>
+</html>
